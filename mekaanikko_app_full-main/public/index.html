@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mekaanikkoarviot</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+</head>
+<body>
+  <header class="header">
+  <div class="header-left">
+    <h1>Mekaanikkoarviot</h1>
+    <p>Arvioi korjaamoja ja mekaanikkoja turvallisesti ja asiallisesti.</p>
+  </div>
+
+  <div class="header-right">
+    <button class="btn secondary">Login</button>
+    <button class="btn primary">Sign up</button>
+  </div>
+</header>
+
+  <div class="container">
+    <div class="map-card">
+      <h2>Korjaamot kartalla</h2>
+      <div id="map"></div>
+    </div>
+
+    <div class="toolbar">
+      <input id="searchInput" type="text" placeholder="Hae nimellä, kaupungilla tai erikoisosaamisella" />
+      <select id="sortSelect">
+        <option value="rating-desc">Parhaat arviot ensin</option>
+        <option value="rating-asc">Heikoimmat arviot ensin</option>
+        <option value="name-asc">Nimi A–Ö</option>
+      </select>
+    </div>
+
+    <div id="mechanicsGrid" class="grid"></div>
+
+    <div class="footer-note">
+      Arvioinnissa käsitellään vain palvelun laatua, ei henkilön suojattuja ominaisuuksia kuten ikää, alkuperää, uskontoa, terveydentilaa tai seksuaalista suuntautumista.
+    </div>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="script.js"></script>
+</body>
+</html>
